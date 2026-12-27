@@ -13,7 +13,9 @@ class AppTheme {
     final isLight = b == Brightness.light;
 
     return base.copyWith(
-      textTheme: GoogleFonts.poppinsTextTheme(base.textTheme),
+      textTheme: base.textTheme.apply(
+        fontFamily: GoogleFonts.poppins().fontFamily,
+      ),
       scaffoldBackgroundColor: isLight
           ? const Color(0xFFF6F7FB)
           : const Color(0xFF0F1115),
